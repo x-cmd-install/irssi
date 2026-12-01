@@ -26,13 +26,13 @@ Total: **73,532** lines of code across **541** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5.1 / 10**
+Overall score: **5 / 10**
 
 Lowest-scoring checks:
 
+- **Maintained** (4/10) — 0 commit(s) and 5 issue activity found in the last 90 days -- score normalized to 4
 - **Code-Review** (3/10) — Found 4/12 approved changesets -- score normalized to 3
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,177 · **Forks**: 394 · **Open issues**: 675 · **Contributors**: 125
+- **Stars**: 3,177 · **Forks**: 393 · **Open issues**: 675 · **Contributors**: 125
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 2 | 1 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 2 | 1 | 3 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 4 | 3 | 6 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 11 | 4 | 8 | 0 |
-| 360d | 2025-12-05 | 0 | 8 | 18 | 5 | 15 | 14 |
-| last720d | 2024-12-10 | 0 | 32 | 22 | 7 | 33 | 90 |
+| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 1 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 2 | 1 | 3 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 4 | 3 | 6 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 11 | 4 | 8 | 0 |
+| 360d | 2025-12-06 | 0 | 8 | 18 | 5 | 15 | 14 |
+| last720d | 2024-12-11 | 0 | 32 | 22 | 7 | 33 | 90 |
 
 ## Release assets
 
@@ -76,25 +76,6 @@ Lowest-scoring checks:
 | [perl-again.patch](https://github.com/irssi/irssi/releases/download/1.4.5/perl-again.patch) | 2.9 KiB | `other` |
 | [ZZZZZ_DO_NOT_USE_GITHUB_SOURCE_LINK](https://github.com/irssi/irssi/releases/download/1.4.5/ZZZZZ_DO_NOT_USE_GITHUB_SOURCE_LINK) | 34 B | `other` |
 
-## Distribution status
-
-Reported by **209** distros on [repology.org](https://repology.org/project/irssi). **143** are ✅ on the latest upstream release, **58** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.5` | ✅ latest |
-| Debian 14 | `1.4.5` | ✅ latest |
-| Debian 13 | `1.4.5` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.4.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.5` | ✅ latest |
-| Arch | `1.4.5` | ✅ latest |
-| Homebrew | `1.4.5` | ✅ latest |
-| Fedora rawhide | `1.4.5` | ✅ latest |
-| Nix unstable | `1.4.5` | ✅ latest |
-| Void | `1.4.5` | ✅ latest |
-| Alpine edge | `1.4.5` | ✅ latest |
-| openSUSE Tumbleweed | `1.4.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for irssi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `irssi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +85,4 @@ Install metadata for irssi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:10:51Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T19:02:11Z._

@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,177 · **Forks**: 393 · **Open issues**: 675 · **Contributors**: 125
+- **Stars**: 3,177 · **Forks**: 394 · **Open issues**: 675 · **Contributors**: 125
 
 ## Totals (cumulative)
 
-- **Releases**: 28 · **Merged PRs**: 769 · **Open PRs**: 31 · **Closed issues**: 466 · **Open issues**: 209 · **Commits**: 6931
+- **Releases**: 28 · **Merged PRs**: 769 · **Open PRs**: 32 · **Closed issues**: 466 · **Open issues**: 209 · **Commits**: 6931
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 0 | 2 | 1 | 1 | 0 |
-| last60d | 2026-10-02 | 0 | 0 | 2 | 1 | 3 | 0 |
-| 90d | 2026-09-02 | 0 | 0 | 4 | 3 | 6 | 0 |
-| last180d | 2026-06-04 | 0 | 0 | 11 | 4 | 8 | 0 |
-| 360d | 2025-12-06 | 0 | 8 | 18 | 5 | 15 | 14 |
-| last720d | 2024-12-11 | 0 | 32 | 22 | 7 | 33 | 90 |
+| 30d | 2026-11-02 | 0 | 0 | 3 | 1 | 1 | 0 |
+| last60d | 2026-10-03 | 0 | 0 | 3 | 1 | 3 | 0 |
+| 90d | 2026-09-03 | 0 | 0 | 5 | 3 | 6 | 0 |
+| last180d | 2026-06-05 | 0 | 0 | 12 | 4 | 8 | 0 |
+| 360d | 2025-12-07 | 0 | 8 | 19 | 5 | 15 | 14 |
+| last720d | 2024-12-12 | 0 | 32 | 23 | 7 | 33 | 90 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for irssi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:02:11Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:00:15Z._

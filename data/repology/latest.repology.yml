@@ -1,96 +1,3 @@
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.4
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: irssi
-  visiblename: irssi
-  version: 1.2.3
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.4
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: pld
-  srcname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-7
-  status: newest
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-dev
-    - irssi-plugin-otr
-  visiblename: irssi
-  version: 1.2.3
-  origversion: 1.2.3-1
-  status: outdated
-  maintainers:
-    - rhonda@debian.org
-  categories:
-    - net
-- repo: cygwin
-  srcname: irssi
-  binname: irssi-devel
-  visiblename: irssi-devel
-  version: 1.4.5
-  origversion: 1.4.5-3+43f1727ef9
-  status: newest
-  summary: Modular text mode IRC client with Perl scripting
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Net
-- repo: gnuguix
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  summary: Extensible terminal-based IRC client
-- repo: cygwin
-  srcname: irssi
-  binname: irssi-debuginfo
-  visiblename: irssi-debuginfo
-  version: 1.4.5
-  origversion: 1.4.5-3+43f1727ef9
-  status: newest
-  summary: Modular text mode IRC client with Perl scripting
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - Debug
 - repo: adelie_current
   subrepo: user
   srcname: irssi
@@ -104,18 +11,6 @@
     - sheila@vulpine.house
   licenses:
     - GPL-2.0+ AND ISC
-- repo: nix_stable_24_05
-  srcname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  summary: Terminal based IRC client
-  maintainers:
-    - mail@fabian-affolter.ch
-    - jason@oconal.id.au
-  licenses:
-    - GPL-2.0-or-later
 - repo: adelie_current
   subrepo: user
   srcname: irssi
@@ -278,22 +173,6 @@
     - ncopa@alpinelinux.org
   licenses:
     - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-dev
-    - irssi-plugin-otr
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  maintainers:
-    - rhonda@debian.org
-    - unit193@debian.org
-  categories:
-    - net
 - repo: alpine_3_19
   subrepo: community
   srcname: irssi
@@ -305,594 +184,6 @@
   summary: Modular textUI IRC client with IPv6 support (development files)
   maintainers:
     - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_19
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r1
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_19
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r1
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_19
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r1
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_19
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r1
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_20
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r2
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: aosc
-  srcname: app-web/irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-2
-  status: newest
-  summary: Modular text mode IRC client with Perl scripting
-  maintainers:
-    - fallback-mnt-aosc@repology
-  categories:
-    - web
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_21
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r3
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: raspbian_stable
-  subrepo: main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  maintainers:
-    - rhonda@debian.org
-    - unit193@debian.org
-  categories:
-    - net
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_22
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r4
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_23
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r6
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: nix_stable_24_11
-  srcname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  summary: Terminal based IRC client
-  maintainers:
-    - mail@fabian-affolter.ch
-    - jason@oconal.id.au
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: raspbian_testing
-  subrepo: main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  maintainers:
-    - rhonda@debian.org
-    - unit193@debian.org
-  categories:
-    - net
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_24
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r7
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi-dev
-  visiblename: irssi-dev
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (development files)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi-doc
-  visiblename: irssi-doc
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Modular textUI IRC client with IPv6 support (documentation)
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi-otr
-  visiblename: irssi-otr
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Irssi module for enabling OTR functionality
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi-perl
-  visiblename: irssi-perl
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Irssi perl support and scripts
-  maintainers:
-    - omni+alpine@hack.org
-  licenses:
-    - GPL-2.0-or-later WITH OpenSSL-Exception
-- repo: nix_stable_25_05
-  srcname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  summary: Terminal based IRC client
-  maintainers:
-    - mail@fabian-affolter.ch
-    - jason@oconal.id.au
-  licenses:
-    - GPL-2.0-or-later
-- repo: alpine_3_25
-  subrepo: community
-  srcname: irssi
-  binname: irssi-proxy
-  visiblename: irssi-proxy
-  version: 1.4.5
-  origversion: 1.4.5-r9
-  status: newest
-  summary: Irssi module for enabling bouncer-like functionality
-  maintainers:
-    - omni+alpine@hack.org
   licenses:
     - GPL-2.0-or-later WITH OpenSSL-Exception
 - repo: alpine_edge
@@ -904,6 +195,560 @@
   origversion: 1.4.5-r9
   status: newest
   summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r1
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r1
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r1
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_19
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r1
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_20
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r2
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: newest
+  maintainers:
+    - rhonda@debian.org
+    - unit193@debian.org
+  categories:
+    - net
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_21
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r3
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: pclinuxos
+  srcname: irssi
+  visiblename: irssi
+  version: 1.2.2
+  origversion: 1.2.2-1pclos2019
+  status: outdated
+  summary: Irssi is an IRC client
+  categories:
+    - Networking/IRC
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_22
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r4
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_23
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r6
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.4
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_24
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r7
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi-dev
+  visiblename: irssi-dev
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (development files)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi-doc
+  visiblename: irssi-doc
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Modular textUI IRC client with IPv6 support (documentation)
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi-otr
+  visiblename: irssi-otr
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Irssi module for enabling OTR functionality
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi-perl
+  visiblename: irssi-perl
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Irssi perl support and scripts
+  maintainers:
+    - omni+alpine@hack.org
+  licenses:
+    - GPL-2.0-or-later WITH OpenSSL-Exception
+- repo: alpine_3_25
+  subrepo: community
+  srcname: irssi
+  binname: irssi-proxy
+  visiblename: irssi-proxy
+  version: 1.4.5
+  origversion: 1.4.5-r9
+  status: newest
+  summary: Irssi module for enabling bouncer-like functionality
   maintainers:
     - omni+alpine@hack.org
   licenses:
@@ -1015,6 +860,18 @@
     - GPLv2+
   categories:
     - Networking/IRC
+- repo: aosc
+  srcname: app-web/irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-2
+  status: newest
+  summary: Modular text mode IRC client with Perl scripting
+  maintainers:
+    - fallback-mnt-aosc@repology
+  categories:
+    - web
 - repo: arch
   subrepo: extra
   srcname: irssi
@@ -1158,6 +1015,34 @@
   srcname: irssi
   binname: irssi
   visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-3+43f1727ef9
+  status: newest
+  summary: Modular text mode IRC client with Perl scripting
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Net
+- repo: cygwin
+  srcname: irssi
+  binname: irssi-debuginfo
+  visiblename: irssi-debuginfo
+  version: 1.4.5
+  origversion: 1.4.5-3+43f1727ef9
+  status: newest
+  summary: Modular text mode IRC client with Perl scripting
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - Debug
+- repo: cygwin
+  srcname: irssi
+  binname: irssi-devel
+  visiblename: irssi-devel
   version: 1.4.5
   origversion: 1.4.5-3+43f1727ef9
   status: newest
@@ -1358,6 +1243,21 @@
     - gpl-2.0-or-later AND gpl-2.0-only AND gfdl-1.1-or-later AND licenseref-fedora-public-domain AND hpnd-markus-kuhn
   categories:
     - Unspecified
+- repo: ubuntu_20_04
+  subrepo: focal-updates/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.2.2
+  origversion: 1.2.2-1ubuntu1.1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
 - repo: fedora_42
   subrepo: release
   srcname: irssi
@@ -1497,6 +1397,29 @@
     - GPL-2
   categories:
     - net-irc
+- repo: gnuguix
+  srcname: irssi
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  summary: Extensible terminal-based IRC client
+- repo: ubuntu_20_04
+  subrepo: focal/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.2.2
+  origversion: 1.2.2-1ubuntu1
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
 - repo: haikuports_master
   srcname: net-irc/irssi
   visiblename: net-irc/irssi
@@ -1544,15 +1467,6 @@
     - GPL-2
   categories:
     - net-irc
-- repo: slackware_current
-  subrepo: slackware
-  binname: irssi
-  visiblename: irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: liguros_stable
   srcname: net-irc/irssi
   visiblename: net-irc/irssi
@@ -1695,6 +1609,42 @@
   summary: Modular text mode IRC client with Perl scripting
   licenses:
     - spdx:GPL-2.0-or-later
+- repo: nix_stable_24_05
+  srcname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  summary: Terminal based IRC client
+  maintainers:
+    - mail@fabian-affolter.ch
+    - jason@oconal.id.au
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_24_11
+  srcname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  summary: Terminal based IRC client
+  maintainers:
+    - mail@fabian-affolter.ch
+    - jason@oconal.id.au
+  licenses:
+    - GPL-2.0-or-later
+- repo: nix_stable_25_05
+  srcname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  summary: Terminal based IRC client
+  maintainers:
+    - mail@fabian-affolter.ch
+    - jason@oconal.id.au
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_stable_25_11
   srcname: irssi
   visiblename: irssi
@@ -1851,15 +1801,6 @@
   summary: irssi - a terminal based IRC client
   categories:
     - Applications/Internet
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: irssi
-  visiblename: irssi
-  version: 1.2.3
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
 - repo: openmamba
   subrepo: base
   srcname: irssi
@@ -2002,22 +1943,6 @@
   categories:
     - net
 - repo: parrot
-  subrepo: parrot-updates/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
-  visiblename: irssi
-  version: 1.4.5
-  origversion: 1.4.5-1
-  status: newest
-  maintainers:
-    - rhonda@debian.org
-    - unit193@debian.org
-  categories:
-    - net
-- repo: parrot
   subrepo: parrot/main
   srcname: irssi
   binnames:
@@ -2033,15 +1958,6 @@
     - unit193@debian.org
   categories:
     - net
-- repo: pclinuxos
-  srcname: irssi
-  visiblename: irssi
-  version: 1.2.2
-  origversion: 1.2.2-1pclos2019
-  status: outdated
-  summary: Irssi is an IRC client
-  categories:
-    - Networking/IRC
 - repo: pkgsrc_2026_2
   srcname: chat/irssi
   binname: irssi
@@ -2071,13 +1987,82 @@
   binname: irssi
   visiblename: chat/irssi
   version: 1.4.5
-  origversion: 1.4.5nb8
+  origversion: 1.4.5nb10
   status: newest
   summary: Secure and modular IRC client with text mode user interface
   maintainers:
     - pkgsrc-users@netbsd.org
   categories:
     - chat
+- repo: pld
+  srcname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-7
+  status: newest
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-dev
+    - irssi-plugin-otr
+  visiblename: irssi
+  version: 1.2.3
+  origversion: 1.2.3-1
+  status: outdated
+  maintainers:
+    - rhonda@debian.org
+  categories:
+    - net
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-dev
+    - irssi-plugin-otr
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: newest
+  maintainers:
+    - rhonda@debian.org
+    - unit193@debian.org
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: newest
+  maintainers:
+    - rhonda@debian.org
+    - unit193@debian.org
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.4.5
+  origversion: 1.4.5-1
+  status: newest
+  maintainers:
+    - rhonda@debian.org
+    - unit193@debian.org
+  categories:
+    - net
 - repo: ravenports
   srcname: irssi
   binname: irssi
@@ -2143,6 +2128,51 @@
   version: 1.4.4
   origversion: null
   status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: irssi
+  visiblename: irssi
+  version: 1.2.3
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.4
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: irssi
+  visiblename: irssi
+  version: 1.4.5
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: irssi
+  visiblename: irssi
+  version: 1.2.3
+  origversion: null
+  status: legacy
   maintainers:
     - volkerdi@slackware.com
 - repo: slitaz_i486
@@ -2270,36 +2300,6 @@
   summary: Terminal based IRC client
   maintainers:
     - termux@github
-- repo: ubuntu_20_04
-  subrepo: focal/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
-  visiblename: irssi
-  version: 1.2.2
-  origversion: 1.2.2-1ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-- repo: ubuntu_20_04
-  subrepo: focal-updates/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
-  visiblename: irssi
-  version: 1.2.2
-  origversion: 1.2.2-1ubuntu1.1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
 - repo: ubuntu_22_04
   subrepo: jammy/main
   srcname: irssi
@@ -2411,6 +2411,18 @@
     - unit193@debian.org
   categories:
     - net
+- repo: vaur
+  srcname: irssi-git
+  binname: irssi-git
+  visiblename: irssi-git
+  version: "1.5"
+  origversion: 1.5+1.dev.r237.g5c159375-1
+  status: rolling
+  summary: Modular text mode IRC client with Perl scripting
+  maintainers:
+    - atticf@aur
+  licenses:
+    - GPL-2.0-only
 - repo: void_x86_64
   subrepo: x86_64
   srcname: irssi
@@ -2473,33 +2485,12 @@
   summary: Modular text mode IRC client with Perl scripting
   maintainers:
     - wonkru-dev@proton.me
-- repo: wikidata
-  srcname: Q746544
-  visiblename: Irssi
-  version: 1.4.5
-  origversion: null
-  status: newest
-  summary: text-mode IRC client
-  licenses:
-    - GNU General Public License, version 2.0 or later
 - repo: eurolinux_8
   subrepo: appstream
   srcname: irssi
   visiblename: irssi
   version: 1.1.1
-  origversion: 1.1.1-2.el8
-  status: outdated
-  summary: Modular text mode IRC client with Perl scripting
-  licenses:
-    - GPLv2+
-  categories:
-    - Applications/Communications
-  vulnerable: true
-- repo: amazon_2
-  srcname: irssi
-  visiblename: irssi
-  version: 0.8.15
-  origversion: 0.8.15-16.amzn2
+  origversion: 1.1.1-3.el8
   status: outdated
   summary: Modular text mode IRC client with Perl scripting
   licenses:
@@ -2522,22 +2513,18 @@
   categories:
     - Applications/Communications
   vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
+- repo: eurolinux_8
+  subrepo: appstream
   srcname: irssi
-  binnames:
-    - irssi
-    - irssi-plugin-otr
-    - irssi-dev
   visiblename: irssi
-  version: 1.4.3
-  origversion: 1.4.3-2
+  version: 1.1.1
+  origversion: 1.1.1-2.el8
   status: outdated
-  maintainers:
-    - rhonda@debian.org
-    - unit193@debian.org
+  summary: Modular text mode IRC client with Perl scripting
+  licenses:
+    - GPLv2+
   categories:
-    - net
+    - Applications/Communications
   vulnerable: true
 - repo: amazon_1
   subrepo: main
@@ -2557,6 +2544,18 @@
   visiblename: irssi
   version: 0.8.15
   origversion: 0.8.15-16.amzn2.0.2
+  status: outdated
+  summary: Modular text mode IRC client with Perl scripting
+  licenses:
+    - GPLv2+
+  categories:
+    - Applications/Communications
+  vulnerable: true
+- repo: amazon_2
+  srcname: irssi
+  visiblename: irssi
+  version: 0.8.15
+  origversion: 0.8.15-16.amzn2
   status: outdated
   summary: Modular text mode IRC client with Perl scripting
   licenses:
@@ -2623,19 +2622,6 @@
     - unit193@debian.org
   categories:
     - net
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: appstream
-  srcname: irssi
-  visiblename: irssi
-  version: 1.1.1
-  origversion: 1.1.1-3.el8
-  status: outdated
-  summary: Modular text mode IRC client with Perl scripting
-  licenses:
-    - GPLv2+
-  categories:
-    - Applications/Communications
   vulnerable: true
 - repo: gobolinux
   srcname: Irssi
@@ -2721,6 +2707,23 @@
   categories:
     - Networking/IRC
   vulnerable: true
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-plugin-otr
+    - irssi-dev
+  visiblename: irssi
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: outdated
+  maintainers:
+    - rhonda@debian.org
+    - unit193@debian.org
+  categories:
+    - net
+  vulnerable: true
 - repo: rocky_8
   subrepo: AppStream
   srcname: irssi
@@ -2758,21 +2761,6 @@
     - Networking/IRC
   vulnerable: true
 - repo: ubuntu_14_04
-  subrepo: trusty/main
-  srcname: irssi
-  binnames:
-    - irssi
-    - irssi-dev
-  visiblename: irssi
-  version: 0.8.15
-  origversion: 0.8.15-5ubuntu3
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-  categories:
-    - net
-  vulnerable: true
-- repo: ubuntu_14_04
   subrepo: trusty-updates/main
   srcname: irssi
   binnames:
@@ -2787,16 +2775,15 @@
   categories:
     - net
   vulnerable: true
-- repo: ubuntu_16_04
-  subrepo: xenial/main
+- repo: ubuntu_14_04
+  subrepo: trusty/main
   srcname: irssi
   binnames:
     - irssi
-    - irssi-dbg
     - irssi-dev
   visiblename: irssi
-  version: 0.8.19
-  origversion: 0.8.19-1ubuntu1
+  version: 0.8.15
+  origversion: 0.8.15-5ubuntu3
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2819,15 +2806,16 @@
   categories:
     - net
   vulnerable: true
-- repo: ubuntu_18_04
-  subrepo: bionic/main
+- repo: ubuntu_16_04
+  subrepo: xenial/main
   srcname: irssi
   binnames:
     - irssi
+    - irssi-dbg
     - irssi-dev
   visiblename: irssi
-  version: 1.0.5
-  origversion: 1.0.5-1ubuntu4
+  version: 0.8.19
+  origversion: 0.8.19-1ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -2843,6 +2831,21 @@
   visiblename: irssi
   version: 1.0.5
   origversion: 1.0.5-1ubuntu4.2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+  categories:
+    - net
+  vulnerable: true
+- repo: ubuntu_18_04
+  subrepo: bionic/main
+  srcname: irssi
+  binnames:
+    - irssi
+    - irssi-dev
+  visiblename: irssi
+  version: 1.0.5
+  origversion: 1.0.5-1ubuntu4
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com

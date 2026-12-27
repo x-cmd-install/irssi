@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 8 | 0 | 0 | 0 |
-| last60d | 2026-10-27 | 0 | 0 | 10 | 1 | 1 | 0 |
-| 90d | 2026-09-27 | 0 | 0 | 10 | 1 | 3 | 0 |
-| last180d | 2026-06-29 | 0 | 0 | 19 | 3 | 8 | 0 |
-| 360d | 2025-12-31 | 0 | 5 | 25 | 5 | 15 | 11 |
-| last720d | 2025-01-05 | 0 | 31 | 30 | 7 | 32 | 84 |
+| 30d | 2026-11-27 | 0 | 0 | 8 | 0 | 0 | 0 |
+| last60d | 2026-10-28 | 0 | 0 | 10 | 1 | 1 | 0 |
+| 90d | 2026-09-28 | 0 | 0 | 10 | 1 | 3 | 0 |
+| last180d | 2026-06-30 | 0 | 0 | 19 | 3 | 8 | 0 |
+| 360d | 2026-01-01 | 0 | 5 | 25 | 4 | 15 | 11 |
+| last720d | 2025-01-06 | 0 | 31 | 30 | 7 | 32 | 84 |
 
 ## Release assets
 
@@ -76,25 +76,6 @@ Lowest-scoring checks:
 | [perl-again.patch](https://github.com/irssi/irssi/releases/download/1.4.5/perl-again.patch) | 2.9 KiB | `other` |
 | [ZZZZZ_DO_NOT_USE_GITHUB_SOURCE_LINK](https://github.com/irssi/irssi/releases/download/1.4.5/ZZZZZ_DO_NOT_USE_GITHUB_SOURCE_LINK) | 34 B | `other` |
 
-## Distribution status
-
-Reported by **210** distros on [repology.org](https://repology.org/project/irssi). **151** are ✅ on the latest upstream release, **50** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.4.5` | ✅ latest |
-| Debian 14 | `1.4.5` | ✅ latest |
-| Debian 13 | `1.4.5` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.4.5` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.4.5` | ✅ latest |
-| Arch | `1.4.5` | ✅ latest |
-| Homebrew | `1.4.5` | ✅ latest |
-| Fedora rawhide | `1.4.5` | ✅ latest |
-| Nix unstable | `1.4.5` | ✅ latest |
-| Void | `1.4.5` | ✅ latest |
-| Alpine edge | `1.4.5` | ✅ latest |
-| openSUSE Tumbleweed | `1.4.5` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for irssi lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `irssi` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +85,4 @@ Install metadata for irssi lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:16:10Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:03:35Z._
